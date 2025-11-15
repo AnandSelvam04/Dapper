@@ -1,0 +1,6 @@
+@Customer.API.Dapper_HostAddress = http://localhost:5270
+
+GET {{Customer.API.Dapper_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
